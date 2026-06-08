@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "110340804867",
+    "project_id": "wangi-cd78e",
+    "storage_bucket": "wangi-cd78e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:110340804867:android:2588bbebfbe88492931936",
+        "android_client_info": {
+          "package_name": "com.example.wangi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "110340804867-ojuc28n3lu7bjfe8qirb51tbmdjqp5ej.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wangi",
+            "certificate_hash": "cb8ab0d2d8cd46fe99b6561c21d8d408f648947e"
+          }
+        },
+        {
+          "client_id": "110340804867-9s3ofho61b9gsp4e3irl36sjvir0a0r2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAKq8lP2dn3rLQ9o0cGxHZv1Y_KWcNoE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "110340804867-9s3ofho61b9gsp4e3irl36sjvir0a0r2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
